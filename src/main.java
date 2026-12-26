@@ -10,5 +10,5 @@ void main() {
 
    //jkujugj
 
-    System.out.println("added new changes");
+    System.out.println("added changes");
 }
